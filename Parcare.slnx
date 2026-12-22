@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Parcare.Application/Parcare.Application.csproj" />
+  <Project Path="Parcare.Domain/Parcare.Domain.csproj" />
+  <Project Path="Parcare.Infrastructure/Parcare.Infrastructure.csproj" />
+  <Project Path="Parcare.UI/Parcare.UI.csproj" />
+</Solution>
